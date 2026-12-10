@@ -69,6 +69,22 @@
     right: calc((100% - 300px - min(100% - 300px, {{ site.page_width | default: '800px' }})) / 2 + 25px);
 }
 
+/* === 工具栏按钮图标统一规格 ===
+ * style.css 中 .book-header .btn 基础字号为 14px，图标偏小且此前 Home 被单独放大到 17px，
+ * 这里统一为 16px；如需调整所有按钮图标大小，只改这一处即可。
+ */
+.book-header .btn .fa {
+    font-size: 16px;
+}
+
+/* 光学补偿：fa-home / fa-github 字形在字号框内占比偏小，同为 16px 时观感小一号，
+ * 单独 +1px 拉齐；若观感仍偏小，把下面的 17px 调到 18px 即可（只改这一处）。
+ */
+.book-header .btn .fa-home,
+.book-header .btn .fa-github {
+    font-size: 20px;
+}
+
 /* scrollbar */
 ::-webkit-scrollbar {
     width: 5px;

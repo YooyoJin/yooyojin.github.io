@@ -4,7 +4,6 @@ Allow: /
 
 # Sitemap location
 Sitemap: https://yooyojin.github.io/sitemap.xml
-Sitemap: https://yooyojin.github.io/sitemap.xml.gz
 
 # Google-specific directives
 User-agent: Googlebot

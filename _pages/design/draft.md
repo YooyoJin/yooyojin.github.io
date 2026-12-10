@@ -5,6 +5,8 @@ date: 2024-11-01
 last_modified_at: 2025-10-30
 category: Jekyll
 layout: post
+sitemap: false
+noindex: true
 mermaid: true
 cover: https://github.com/YooyoJin/picx-images-hosting/raw/master/draft/页封测试.67y5fwa5lz.gif
 ---

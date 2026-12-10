@@ -16,6 +16,7 @@ permalink: /
 <summary style="cursor: pointer; font-size: 1.2em; font-weight: bold;">💔 血泪史</summary>
 <p style="margin-bottom: 0em;"><strong>嵌入式开发应用笔记：</strong></p>
 <ul>
+<li><em>外部Flash驱动开发笔记（GD25Q16E）</em> <a href="./jekyll/2026-11-20-exflash_case.html">(2026-11-20-exflash_case.html)</a></li>
 <li><em>开关：我确实关了，但我只关了一半</em> <a href="./jekyll/2026-09-07-isolation_transformer.html">(2026-09-07-isolation_transformer.html)</a></li>
 <li><em>MCU基础-BootLoader简易实现</em> <a href="./jekyll/2026-08-18-mcu_basics_bootloader.html">(2026-08-18-mcu_basics_bootloader.html)</a></li>
 <li><em>MPPT开发笔记（索引）</em> <a href="./jekyll/2026-04-13-mppt_case.html">(2026-04-13-mppt_case.html)</a></li>
@@ -64,6 +65,8 @@ permalink: /
 <details>
 <summary style="cursor: pointer; font-size: 1.2em; font-weight: bold;">🛠️ 舞铲阶级必胜</summary>
 <ul>
+
+<li><em>IAR开发环境</em> <a href="./jekyll/2026-10-22-iar.html">(2026-10-22-iar.html)</a></li>
 <li><em>VSCode应用-clangd极速配置</em> <a href="./jekyll/2026-11-12-vscode_clangd.html">(2026-11-12-vscode_clangd.html)</a></li>
 <li><em>缩写给我往好的缩啊</em> <a href="./jekyll/2026-09-18-death_note.html">(2026-09-18-death_note.html)</a></li>
 <li><em>VSCode应用-软件编码</em> <a href="./jekyll/2026-06-18-vscode_encoding.html">(2026-06-18-vscode_encoding.html)</a></li>
