@@ -70,26 +70,26 @@ require(['gitbook', 'jquery'], function(gitbook, $) {
     gitbook.events.bind('start', function(e, config) {
         var opts = config.sharing;
 
-        // 添加自定义CSS调整图标位置
-        $('<style>')
-            .text(`
-                .home-button-icon {
-                    font-size: 17px !important;
-                    position: relative;
-                    top: 1.1px !important;  /* 向下移动1像素 */
-                }
-            `)
-        .appendTo('head');
-
         // 创建返回主页按钮
         gitbook.toolbar.createButton({
-            icon: 'fa fa-home home-button-icon', // 主页图标，添加自定义class
+            icon: 'fa fa-home', // 主页图标
             label: 'Home', // 按钮标签
             position: 'left',
             onClick: function(e) {
                 e.preventDefault();
                 // 跳转到主页，您可以根据需要修改主页URL
                 window.location.href = '/'; // 或者使用具体的主页URL
+            }
+        });
+
+        // 创建 GitHub 跳转按钮
+        gitbook.toolbar.createButton({
+            icon: 'fa fa-github', // GitHub 图标
+            label: 'GitHub',
+            position: 'left',
+            onClick: function(e) {
+                e.preventDefault();
+                window.open('https://github.com/YooyoJin');
             }
         });
 
