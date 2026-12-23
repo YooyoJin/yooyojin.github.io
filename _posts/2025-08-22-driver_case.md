@@ -2,7 +2,7 @@
 title: 电机驱动开发笔记（LV8731V）
 author: YooyoJin
 date: 2025-08-22
-last_modified_at: 2026-05-10
+last_modified_at: 2026-12-22
 category: Jekyll
 layout: post
 mermaid: true
@@ -205,12 +205,12 @@ DCM模式下，驱动直流电机时，支持待机与刹车。
 如下图是电机H桥电路简图：
 ``` cmd
    VCC
-    |-----------
-   SW1         SW3
-    |-----M-----|
-   SW2         SW4
-     -----------|
-               GND
+    |-------------
+   [SW1]        [SW3]
+    |-----[M]-----|
+   [SW2]        [SW4]
+     -------------|
+                 GND
 ```
 _**说明**_
 - M 直流电机
