@@ -1,5 +1,5 @@
 ---
-title: MCU基础-OTA升级
+title: MCU基础-OTA+IAP
 author: YooyoJin
 date: 2026-11-18
 last_modified_at: 2026-11-19
@@ -70,7 +70,7 @@ Modbus一帧装不下几百KB，分包是必然的。思路：
 
 ## 3. Boot侧：升级检查与搬运
 
-Boot这边是升级流程里唯一的主角，上电后按部就班：先看上次有没有没干完的活，再看有没有新活，都没有就跳App。
+Boot这边是升级流程里唯一的主角，上电后按部就班：先看上次有没有没干完的活，再看有没有新活，都没有就跳App。这个流程高级的说法是IAP(In Application Programing)
 
 Boot上电后的流程：
 1. 初始化：时钟、外部Flash
