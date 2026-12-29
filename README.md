@@ -100,8 +100,9 @@ permalink: /
 </details>
 
 <details>
-<summary style="cursor: pointer; font-size: 1.2em; font-weight: bold;">🧭 生存指南</summary>
+<summary style="cursor: pointer; font-size: 1.2em; font-weight: bold;">💭 啊吧啊吧</summary>
 <ul>
+<li><em>到处是水，却没有一滴能喝</em> <a href="./jekyll/2026-11-26-infoflow.html">(2026-11-26-infoflow.html)</a></li>
 <li><em>问题分析与心态</em> <a href="./jekyll/2026-01-12-problem_and_mindset.html">(2026-01-12-problem_and_mindset.html)</a></li>
 <li><em>"完美"陷阱</em> <a href="./jekyll/2025-10-15-perfect_trap.html">(2025-10-15-perfect_trap.html)</a></li>
 <li><em>软件架构设计</em> <a href="./jekyll/2025-06-13-software_architecture_design.html">(2025-06-13-software_architecture_design.html)</a></li>
